@@ -5,3 +5,8 @@
 
 # Zarejestrowani (/api/v1/secure/enpoints)
  - full access 
+
+# Authorization (/api/v1/authorize/enpoints)
+ - login 
+ - register 
+ - logout
