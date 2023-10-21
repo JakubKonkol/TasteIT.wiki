@@ -1,9 +1,8 @@
 # Controllers
 
 ### GuestController(/api/v1/guest/) 
- - GET -> 
- - GET -> 
- - GET -> 
+ - GET -> /drink/id -> informacje o drinku o konkretnym id
+ - GET -> /drink/random -> losowy drink
 
 ### SecureController (/api/v1/secure/) + TOKEN
  - UsersController
