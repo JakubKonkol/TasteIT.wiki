@@ -1,12 +1,16 @@
-# Goscie (/api/v1/guest/endpoints)
- - dostep do drinkow +  skladniki 
- - daily drink 
- - Wyszukiwanie 
+# Controllers
 
-# Zarejestrowani (/api/v1/secure/enpoints)
- - full access 
+### GuestController(/api/v1/guest/) 
+ - GET -> 
+ - GET -> 
+ - GET -> 
 
-# Authorization (/api/v1/authorize/enpoints)
- - login 
- - register 
- - logout
+### SecureController (/api/v1/secure/) + TOKEN
+ - UsersController
+ - YourBarController
+ - etc.. 
+
+### Authorization (/api/v1/authorize/)
+ - /login 
+ - /register 
+ - /logout
