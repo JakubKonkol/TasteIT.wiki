@@ -3,5 +3,5 @@
  - daily drink 
  - Wyszukiwanie 
 
-# Zarejestrowani (/api/v1/secure/)
+# Zarejestrowani (/api/v1/secure/enpoints)
  - full access 
