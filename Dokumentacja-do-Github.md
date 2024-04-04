@@ -11,3 +11,5 @@
 
 ### Nazewnictwo Pull Requestów (PRs):
 [testing] <--- [69-nazwa-issue]
+
+![gh drawio](https://github.com/JakubKonkol/MixIT/assets/91895624/eb160421-bfd9-4c7b-8f47-8c3b27c758d4)
