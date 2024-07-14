@@ -66,6 +66,7 @@ b) Na Branch testing: Nadaj mu tytuł _[testing] <--- [69-nazwa-brancha]_
 
 11. Jeżeli Twoja PRka obali testy na testing, wprowadzasz zmiany na głównym branchu taska, po skończeniu tworzysz nowy branding typu helping i wystawiasz z niego PR do testing.
 
+12. Jeżeli zmienia się status twojego zadania, np. zostało zmergowane do _testing_ PAMIĘTAJ, ŻEBY ZMIENIAĆ TEŻ JEGO STATUS NA TABLICY Z TASKAMI
 
 
 ![gh drawio](https://github.com/JakubKonkol/MixIT/assets/91895624/eb160421-bfd9-4c7b-8f47-8c3b27c758d4)
