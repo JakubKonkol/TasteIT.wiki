@@ -11,7 +11,7 @@
 5. **Release** - branch zawierający wersję aplikacji gotową do produkcji. Kod na tej gałęzi jest przygotowany do deployu. Wersja aplikacji na tym branchu jest co jakiś czas pobierana z gałęzi Master, po odpowiednich przygotowaniach do produkcji.
 
 ### Proces tworzenia Branchy, wystawiania oraz oceniania Pull Requests:
-1. Klikasz w danego taska i wybierasz "Create a branch", to przygotuję ci już jego nazwę i wystarczy kliknąć "Create Branch" (jeżeli nazwa wydaje ci się zbyt długa, możesz ją trochę skrócić). Swojego brancha tworzysz 'odbijając' się od _Release-Candidate_
+1. Klikasz w danego taska i wybierasz "Create a branch", to przygotuje ci już jego nazwę i wystarczy kliknąć "Create Branch" (jeżeli nazwa wydaje ci się zbyt długa, możesz ją trochę skrócić). Swojego brancha tworzysz 'odbijając' się od _Release-Candidate_
 
 ![image](https://github.com/user-attachments/assets/f70ee0b6-1ae9-43fd-8d0d-6c7ea731c380)
 
