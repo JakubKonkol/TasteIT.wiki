@@ -7,8 +7,7 @@
 
 ## JavaDocs
 Fajnie było wyjaśnić trochę co w ogóle piszemy, dlatego można wprowadzić JavaDocs:
-1. Nad każdą klasą zamieszczamy informację, kto ją stworzył lub miał duży udział w jej kodzie:
-Możemy także wyjaśnić po krótce czym jest dana klasa
+1. Nad każdą klasą zamieszczamy informację, kto ją stworzył lub miał duży udział w jej kodzie. Możemy także wyjaśnić po krótce czym jest dana klasa
 ![image](https://github.com/user-attachments/assets/705eb420-9345-426e-a4a8-f74b49a473e6)
 
 2. Jeżeli sądzimy, że przeznaczenie naszej metody nie będzie zbyt oczywiste, warto dodać do niej także taki opis:
